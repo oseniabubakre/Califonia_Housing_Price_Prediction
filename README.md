@@ -78,7 +78,7 @@ This project provided practical experience in:
 
 ## Project Files
 
-- `California_Housing_Prediction.ipynb` – Jupyter Notebook containing the analysis, implementation, visualizations and model evaluation.
+- `Housing_Price_Prediction.ipynb` – Jupyter Notebook containing the analysis, implementation, visualizations and model evaluation.
 
 ## Learning Resource
 
